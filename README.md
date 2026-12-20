@@ -32,7 +32,9 @@ Right now I'm a freelance data scientist at CSP Solutions, where I first interne
 </div>
 
 <details>
-<summary><b>open the case file</b> &nbsp;<sub>groundtruth · story, what broke, what came of it</sub></summary>
+<summary><b>▶ watch the demo</b> &nbsp;<sub>groundtruth · video, story, what broke</sub></summary>
+
+https://github.com/user-attachments/assets/02ea8548-c03d-4e0d-b636-8d461bd5ed0e
 
 **The problem.** Seismometers are meant to listen for earthquakes, but in a city they also hear traffic, trains and people. I wanted to know if that 'noise' alone could tell you what day it is.
 
@@ -56,7 +58,9 @@ Right now I'm a freelance data scientist at CSP Solutions, where I first interne
 </div>
 
 <details>
-<summary><b>open the case file</b> &nbsp;<sub>ghost fleet · story, what broke, what came of it</sub></summary>
+<summary><b>▶ watch the demo</b> &nbsp;<sub>ghost fleet · video, story, what broke</sub></summary>
+
+https://github.com/user-attachments/assets/a7e5abd8-e126-4896-b869-c65b5ad31d03
 
 **The problem.** Since 2022 a shadow fleet of ageing tankers has kept sanctioned Russian oil moving by changing names, flags and radio identities. Oil traders want to know whether that hidden supply is rising or falling, and where it goes.
 
@@ -80,7 +84,9 @@ Right now I'm a freelance data scientist at CSP Solutions, where I first interne
 </div>
 
 <details>
-<summary><b>open the case file</b> &nbsp;<sub>baseera (بصيرة) · story, what broke, what came of it</sub></summary>
+<summary><b>▶ watch the demo</b> &nbsp;<sub>baseera (بصيرة) · video, story, what broke</sub></summary>
+
+https://github.com/user-attachments/assets/15498bc4-55c3-497c-b338-3063de48a691
 
 **The problem.** Map apps optimise for distance. For a wheelchair user the shortest route is often impassable, even though OpenStreetMap already records kerbs, steps and step-free access, and guidance stops inside stations and wherever the signal drops.
 
@@ -104,7 +110,9 @@ Right now I'm a freelance data scientist at CSP Solutions, where I first interne
 </div>
 
 <details>
-<summary><b>open the case file</b> &nbsp;<sub>ai ship chartering · story, what broke, what came of it</sub></summary>
+<summary><b>▶ watch the demo</b> &nbsp;<sub>ai ship chartering · video, story, what broke</sub></summary>
+
+https://github.com/user-attachments/assets/2dd35775-dc1c-4e01-8e00-ab50643b6506
 
 **The problem.** Fixing a ship charter takes a charterer 4 to 6 hours of matching, rate-checking and back-and-forth per deal, at a company running 500+ fixtures a year.
 
@@ -128,7 +136,9 @@ Right now I'm a freelance data scientist at CSP Solutions, where I first interne
 </div>
 
 <details>
-<summary><b>open the case file</b> &nbsp;<sub>meccha campus · story, what broke, what came of it</sub></summary>
+<summary><b>▶ watch the demo</b> &nbsp;<sub>meccha campus · video, story, what broke</sub></summary>
+
+https://github.com/user-attachments/assets/b24a9668-7dfe-4866-a4e3-533ba0da8798
 
 **The problem.** A game the whole campus could play for two days on their own phones, with nothing to install and only our students let in.
 
@@ -152,7 +162,9 @@ Right now I'm a freelance data scientist at CSP Solutions, where I first interne
 </div>
 
 <details>
-<summary><b>open the case file</b> &nbsp;<sub>demotape · story, what broke, what came of it</sub></summary>
+<summary><b>▶ watch the demo</b> &nbsp;<sub>demotape · video, story, what broke</sub></summary>
+
+https://github.com/user-attachments/assets/73a6386e-c867-4b37-9ad4-4ff3ec324055
 
 **The problem.** Screen-recorded demos go stale the moment the interface changes, and re-recording them by hand is the chore everybody skips.
 
@@ -12805,7 +12817,7 @@ endsolid valley
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aaaditt/aaaditt/valley/assets/city-night.svg?v=8ac028b8" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aaaditt/aaaditt/valley/assets/city-day.svg?v=d40210e0" /><img src="https://raw.githubusercontent.com/aaaditt/aaaditt/valley/assets/city-day.svg?v=d40210e0" width="100%" alt="A year of contributions as an isometric voxel town; every tower is a day" /></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aaaditt/aaaditt/valley/assets/stats-night.svg?v=993f4faf" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aaaditt/aaaditt/valley/assets/stats-day.svg?v=ce21f434" /><img src="https://raw.githubusercontent.com/aaaditt/aaaditt/valley/assets/stats-day.svg?v=ce21f434" width="100%" alt="GitHub statistics" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aaaditt/aaaditt/valley/assets/stats-night.svg?v=9575449a" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aaaditt/aaaditt/valley/assets/stats-day.svg?v=07d9284e" /><img src="https://raw.githubusercontent.com/aaaditt/aaaditt/valley/assets/stats-day.svg?v=07d9284e" width="100%" alt="GitHub statistics" /></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aaaditt/aaaditt/valley/assets/pulse-night.svg?v=3f72eed8" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aaaditt/aaaditt/valley/assets/pulse-day.svg?v=0a2769fe" /><img src="https://raw.githubusercontent.com/aaaditt/aaaditt/valley/assets/pulse-day.svg?v=0a2769fe" width="100%" alt="Commit rhythm and what I am doing now" /></picture>
 

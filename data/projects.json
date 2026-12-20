@@ -73,7 +73,8 @@
         "76% holidays vs 6%": "atlas groundtruth.md results",
         "33 cities since 2019, 7 cities daily Action, random forest": "atlas groundtruth.md body/results",
         "team": "portfolio projects.ts (team, myPart)"
-      }
+      },
+      "video": "https://github.com/user-attachments/assets/02ea8548-c03d-4e0d-b636-8d461bd5ed0e"
     },
     {
       "slug": "ghost-fleet",
@@ -127,7 +128,8 @@
         "300 tankers, 276 recent position, active tankers down 10% (595 vs 662 vessel-months)": "atlas ghost-fleet.md results; 300 also in portfolio",
         "0.47 AUC, 71% within 5 km": "portfolio projects.ts (ghost-fleet.story.failed)",
         "context": "portfolio projects.ts (event, details: 'reached the national Grand Finale'); atlas event/nova-hackathon.md names it 'Nova'"
-      }
+      },
+      "video": "https://github.com/user-attachments/assets/a7e5abd8-e126-4896-b869-c65b5ad31d03"
     },
     {
       "slug": "baseera",
@@ -171,7 +173,8 @@
         "offline": "portfolio projects.ts (baseera.story.decisions, outcome)",
         "Meta glasses footage": "portfolio highlights; atlas baseera.md results",
         "context, team": "atlas event/hah26-hackathon.md, baseera.md; portfolio event/team"
-      }
+      },
+      "video": "https://github.com/user-attachments/assets/15498bc4-55c3-497c-b338-3063de48a691"
     },
     {
       "slug": "ship-chartering",
@@ -223,7 +226,8 @@
         "500+ annual fixtures, module list": "atlas ship-chartering-ai.md results",
         "team of 8, first author, May 2025": "portfolio projects.ts (myPart); atlas ship-chartering-ai.md body",
         "failed": "inferred from 'Projected' wording and status 'Prototype' in portfolio; no source names a failure"
-      }
+      },
+      "video": "https://github.com/user-attachments/assets/2dd35775-dc1c-4e01-8e00-ab50643b6506"
     },
     {
       "slug": "meccha-campus",
@@ -277,7 +281,8 @@
         "2.5 weeks, 127 + 26 tests, 300-player load test, 161 of ~174": "portfolio projects.ts (meccha-campus.details)",
         "story": "portfolio projects.ts (meccha-campus.story)",
         "repo": "aaaditt/meccha-cham-acm is PRIVATE (gh repo view), so repo is null; watch points to the portfolio case file with the promo video"
-      }
+      },
+      "video": "https://github.com/user-attachments/assets/b24a9668-7dfe-4866-a4e3-533ba0da8798"
     },
     {
       "slug": "demotape",
@@ -322,7 +327,8 @@
       "_sources": {
         "1 command, re-run instead of re-record, perform/cut/caption/post": "portfolio projects.ts (demotape.blurb, outcome, details); atlas demotape.md summary",
         "failed": "'Prototype' status + 're-run it instead of re-recording' in portfolio; no source names a failure of demotape itself"
-      }
+      },
+      "video": "https://github.com/user-attachments/assets/73a6386e-c867-4b37-9ad4-4ff3ec324055"
     }
   ],
   "studio": [
