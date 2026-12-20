@@ -333,7 +333,7 @@ function plotSVG(T, plot) {
   out += `<rect x="31" y="359" width="112" height="38" rx="4" fill="${T.accent}"/>`;
   out += `<path fill="#fffcf4" d="${pixelText('RECENT', 87, 371, 2, 'middle')}"/>`;
   const items = (plot.recent ?? []).map(r => `@${r.login} placed ${NOUN[r.type] ?? r.type}`);
-  if (!items.length) items.push('No builders yet. Press a block button below to place the first one');
+  if (!items.length) items.push('No builders yet. Press a block button above to place the first one');
   const CH = 8.45, GAP = 44;  // monospace advance at 14px; gap between items
   let seq = [...items];
   const seqW = s => s.reduce((w, t) => w + t.length * CH + GAP, 0);

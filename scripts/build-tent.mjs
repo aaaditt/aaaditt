@@ -16,7 +16,7 @@ const FALLBACK = {
   credentials: [
     { name: 'Google AI Professional Certificate (7 courses)', issuer: 'Google, on Coursera', year: 2026 },
     { name: 'Foundations of User Experience (UX) Design', issuer: 'Google, on Coursera', year: 2026 },
-    { name: 'AI Fluency for Students', issuer: 'Anthropic', year: 2026 },
+    { name: 'AI Fluency for Students', issuer: 'Anthropic' },
     { name: 'Introduction to Networking', issuer: 'NVIDIA, on Coursera', year: 2026 },
     { name: 'Prompt Engineering for ChatGPT', issuer: 'Vanderbilt University, on Coursera', year: 2025 },
     { name: 'Introduction to Front-End Development', issuer: 'Meta, on Coursera', year: 2025 },

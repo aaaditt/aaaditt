@@ -83,7 +83,7 @@
       "live": "https://ghost-fleet.vercel.app",
       "watch": "https://ghost-fleet.vercel.app/watch.html",
       "year": 2026,
-      "context": "NOVA Hackathon 2026 · national Grand Finale",
+      "context": "Nova 2026 · reached the national Grand Finale",
       "pitch": "Finds ships in satellite radar and screens the sanctioned shadow-fleet tankers among them.",
       "metrics": [
         {
@@ -217,7 +217,7 @@
       "story": {
         "problem": "Fixing a ship charter takes a charterer 4 to 6 hours of matching, rate-checking and back-and-forth per deal, at a company running 500+ fixtures a year.",
         "approach": "Six AI modules in one platform: vessel matching, ARIMA/LSTM freight-rate prediction, reinforcement-learning negotiation, risk, compliance and a live dashboard, worked through as a Reliance Industries case study.",
-        "failed": "It never sat on a real chartering desk. The headline numbers are projections from the case study, not measurements from production.",
+        "failed": "The headline numbers are projections from the case study, not measurements from production.",
         "result": "Projected fixtures in under 30 minutes, one charterer handling 10x the deals, and 80% smaller chartering teams. Written up as an internal research paper for the CS department."
       },
       "alt": "A chartering dashboard matching a vessel to a cargo, a freight-rate forecast line, and a negotiation thread closing the deal.",
@@ -303,11 +303,6 @@
           "value": "0",
           "unit": "re-records",
           "label": "when the UI changes: re-run the script"
-        },
-        {
-          "value": "4",
-          "unit": "steps",
-          "label": "automated: perform, cut, caption, post to the PR"
         }
       ],
       "stack": [
@@ -320,7 +315,7 @@
       "story": {
         "problem": "Screen-recorded demos go stale the moment the interface changes, and re-recording them by hand is the chore everybody skips.",
         "approach": "You describe the steps; Playwright performs them on the real app while recording and logs every click and when it happened. Because the pipeline knows each action, cuts land on actions, click rings sit where the pointer was, and each chapter lasts as long as its caption takes to read.",
-        "failed": "The thing that failed first was the old way: every hand-recorded demo was out of date by the next UI change. demotape itself is still a prototype.",
+        "failed": null,
         "result": "One command turns a short script into a captioned demo with click rings and zooms, posted straight to the pull request. The demo lives next to the feature as code."
       },
       "alt": "An app being clicked through automatically, with click rings, a smooth zoom and a caption bar, ending on a pull-request comment.",
@@ -350,7 +345,7 @@
       "slug": "minecraft-blueprint",
       "name": "Minecraft Blueprint",
       "link": "https://github.com/aaaditt/minecraft-schematic-maker",
-      "line": "Photo of a building in, 578-block Minecraft build out",
+      "line": "Photo in, Minecraft build out, across 578 block types",
       "tag": "claude vision"
     },
     {

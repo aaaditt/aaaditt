@@ -68,6 +68,7 @@ jobs:
             if [ "$ok" != "true" ]; then exit 0; fi
             type="$(jq -r '.type' "$RUNNER_TEMP/result.json")"
             node scripts/build-plot.mjs
+            node scripts/check-assets.mjs || { echo "plot over budget, not committing" >&2; exit 1; }
             if [ -f scripts/build-readme.mjs ]; then
               node scripts/build-readme.mjs || echo "readme rebuild skipped"
             fi

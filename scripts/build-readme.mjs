@@ -80,8 +80,8 @@ function hero() {
       .replace('width=""', 'height="34"');
     return themedChip || (has(`${f}.svg`) ? `<a href="${c.url}"><img src="${url(`${f}.svg`)}" height="34" alt="${q(c.label.toLowerCase())}" /></a>` : '');
   }).filter(Boolean).join('\n');
-  const signs = [['code', 'code-lab'], ['studio', 'design-studio'], ['arcade', 'the-arcade'], ['workshop', 'the-workshop'], ['machine', 'the-machine']]
-    .map(([id, a]) => pic(`sign-${id}`, `${id} — jump to section`, { width: '19%', href: `#${a}` }))
+  const signs = [['code', 'code-lab'], ['studio', 'design-studio'], ['arcade', 'the-arcade'], ['workshop', 'the-workshop'], ['tent', 'trophy-tent'], ['machine', 'the-machine']]
+    .map(([id, a]) => pic(`sign-${id}`, `${id} — jump to section`, { width: '16%', href: `#${a}` }))
     .filter(Boolean).join('');
   return [
     '<div align="center">',
@@ -126,7 +126,7 @@ function caseFile(f, i) {
   out.push('<div align="center">');
   out.push(pic(`case-${f.slug}`, `${f.name}: ${f.pitch || ''}`, { href: link }));
   const loop = `assets/loops/${f.slug}.webp`;
-  if (has(loop)) out.push(img(loop, f.alt || `${f.name} in motion`, { href: link }));
+  if (has(loop)) out.push(img(loop, f.alt || `${f.name} in motion`, { href: link, width: '82%' }));
   out.push('</div>');
   out.push('');
 
@@ -174,16 +174,9 @@ function codeLab() {
 
 function studio() {
   const items = P.studio || [];
-  const tiles = items.filter(s => has(`assets/studio-${s.slug}-day.svg`) || has(`assets/studio-${s.slug}-night.svg`));
-  const rows = [];
-  if (tiles.length >= 4) {
-    for (let i = 0; i < tiles.length; i += 3) {
-      const cells = tiles.slice(i, i + 3).map(s =>
-        `<td width="33%" align="center">${pic(`studio-${s.slug}`, `${s.name}: ${s.line}`, { href: s.link })}</td>`);
-      rows.push(`<tr>\n${cells.join('\n')}\n</tr>`);
-    }
-  }
-  const body = rows.length ? `<table>\n${rows.join('\n')}\n</table>` : `<div align="center">${pic('studio', 'Design Studio')}</div>`;
+  const shelf = pic('studio', `Design Studio: ${items.map(s => s.name).join(', ')}`, { href: 'https://aaditchandra.com' });
+  const links = items.map(s => `<a href="${s.link}">${s.name}</a>`).join(' &nbsp;·&nbsp; ');
+  const body = `<div align="center">${shelf}\n\n<sub>${links}</sub>\n</div>`;
   return [heading('02', 'studio', 'Design Studio', 'the side of me that cares how it feels.', 'design-studio'), body, ''].join('\n');
 }
 
@@ -198,7 +191,7 @@ function arcade() {
   if (btns) {
     parts.push(`**Grow the valley.** ${a.intro || 'Pick a block. GitHub opens an issue for you, you press create, and a robot I wrote places it on the shared island below and puts your name on the board.'}`, '');
     parts.push('<div align="center">', '', btns, '', pic('plot', 'The island everyone has built so far'), '', '</div>', '');
-    if (a.rules) parts.push(`<sub>${a.rules}</sub>`, '');
+    if (a.rules) parts.push(...[].concat(a.rules).map(r => `<sub>· ${r}</sub><br/>`), '');
   }
   if (has('assets/island.stl')) {
     parts.push('<details>', '<summary><b>⟳ spin the valley</b> &nbsp;<sub>the portfolio\'s island as a real 3D model. drag it.</sub></summary>', '',
@@ -209,9 +202,11 @@ function arcade() {
 
 function workshop() {
   const parts = [heading('04', 'workshop', 'The Workshop', 'proof of work — rebuilt twice a day by a robot i wrote.', 'the-workshop'), '<div align="center">', ''];
+  // screen readers cannot see inside an SVG shown as <img>, so lift each card's own <title> into its alt
+  const titled = (n, fb) => { const f = `assets/${n}-day.svg`; const m = has(f) && /<title>([^<]+)<\/title>/.exec(readFileSync(f, 'utf8')); return m ? m[1] : fb; };
   for (const [n, alt] of [['city', 'A year of contributions as an isometric voxel town; every tower is a day'],
     ['stats', 'GitHub statistics'], ['pulse', 'Commit rhythm and what I am doing now'], ['seasons', 'The year as twelve seasons']]) {
-    const p = pic(n, alt);
+    const p = pic(n, titled(n, alt));
     if (p) parts.push(p, '');
   }
   parts.push('<picture>',
@@ -293,6 +288,7 @@ const md = [
   workshop(),
   divider(),
   tent(),
+  divider(),
   machine(),
   footer(),
 ].filter(Boolean).join('\n');

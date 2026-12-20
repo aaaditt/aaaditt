@@ -31,7 +31,8 @@ function rects(W, H, get) {
 }
 
 // Quads in voxel space (i, up, j) -> two STL triangles, wound counter-clockwise seen from outside.
-const toStl = ([i, up, j]) => [i, N - j, up];
+// Heights are exaggerated 1.6x: at true scale a 32-block-wide island reads as a flat blob in a viewer.
+const toStl = ([i, up, j]) => [i, N - j, +(up * 1.6).toFixed(2)];
 const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
 const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
 const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];

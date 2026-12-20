@@ -14,7 +14,7 @@ const MONO = MONO_.replace(/"/g, "'");
 const FALLBACK = [
   { slug: 'posters', name: 'IEEE BPDC posters', link: 'https://aaditchandra.com/design/posters', line: 'A year of club events, one poster at a time', tag: 'graphic design' },
   { slug: 'jacket-studio', name: 'Jacket Studio', link: 'https://github.com/aaaditt/3d-editor', line: 'Draw flat print panels, see them live on a 3D jacket', tag: 'tool · three.js' },
-  { slug: 'minecraft-blueprint', name: 'Minecraft Blueprint', link: 'https://github.com/aaaditt/minecraft-schematic-maker', line: 'Photo of a building in, 578-block Minecraft build out', tag: 'claude vision' },
+  { slug: 'minecraft-blueprint', name: 'Minecraft Blueprint', link: 'https://github.com/aaaditt/minecraft-schematic-maker', line: 'Photo in, Minecraft build out, across 578 block types', tag: 'claude vision' },
   { slug: 'trip-planner', name: 'Trip Planner', link: 'https://github.com/aaaditt/georgia-trip', line: 'Everyone votes on places; a calendar turns them into days', tag: 'web app' },
   { slug: 'caldr', name: 'Caldr', link: 'https://caldr-eight.vercel.app', line: 'Launch site and design system for an AI calendar', tag: 'web design' },
   { slug: 'mirage', name: 'Mirage', link: 'https://thinkai-mirage.vercel.app', line: "Dubai's April 2024 storm, replayed hour by hour", tag: 'imagine cup prelim' },

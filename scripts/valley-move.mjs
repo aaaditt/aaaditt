@@ -22,6 +22,11 @@ export const TYPES = ['grass', 'water', 'stone', 'wood', 'lantern', 'flower'];
 export const TITLE_RE = /^valley\|place\|(grass|water|stone|wood|lantern|flower)$/;
 const LOGIN_RE = /^[A-Za-z0-9](?:[A-Za-z0-9]|-(?=[A-Za-z0-9])){0,38}$/;
 export const COOLDOWN_MS = 10 * 60 * 1000;
+// Growth limits: keep the plot SVG inside its size budget, and stop a swarm of
+// throwaway accounts from filling the island in an afternoon.
+export const MAX_TOTAL = 500;       // the island is finished at 500 community blocks
+export const PER_BUILDER = 25;      // lifetime blocks per person
+export const HOURLY = 40;           // blocks per rolling hour, across everyone
 export const MAX_H = 4;           // tallest stack of stone/wood
 const SIZE = 24;
 const RADIUS = 11.2;              // buildable disc inside the 24x24 plot: the corners stay sea
@@ -163,6 +168,11 @@ export function move(plot, { title, login, now = Date.now() }) {
   const type = m[1];
   if (!LOGIN_RE.test(String(login ?? ''))) return { ok: false, code: 'login', type, message: 'Unrecognised builder login.', comment: howToPlay('Only GitHub user accounts can place blocks.') };
 
+  const placedByMe = plot.blocks.filter(b => b.by === login && b.by !== 'aaaditt').length;
+  const lastHour = plot.blocks.filter(b => b.by !== 'aaaditt' && now - (Date.parse(b.at) || 0) < 3600e3).length;
+  if ((plot.total ?? 0) >= MAX_TOTAL) return { ok: false, code: 'full', type, login, message: 'The valley is finished.', comment: howToPlay(`The valley is finished: ${MAX_TOTAL} blocks, all placed by visitors. Thank you for stopping by. Season two is coming.`) };
+  if (placedByMe >= PER_BUILDER) return { ok: false, code: 'quota', type, login, message: `@${login} has placed ${PER_BUILDER} blocks.`, comment: howToPlay(`You've placed ${PER_BUILDER} blocks, the most anyone can. Leave some room for the next visitor!`) };
+  if (lastHour >= HOURLY) return { ok: false, code: 'busy', type, login, message: 'The valley is busy.', comment: howToPlay('The valley is getting a lot of builders right now, so this block was not placed. Try again in an hour.') };
   const last = Math.max(0, ...plot.blocks.filter(b => b.by === login).map(b => Date.parse(b.at) || 0));
   if (now - last < COOLDOWN_MS) {
     const mins = Math.max(1, Math.ceil((COOLDOWN_MS - (now - last)) / 60000));

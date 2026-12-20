@@ -21,7 +21,7 @@ const FALLBACK = [
       { value: '94.9', unit: '%', label: 'median balanced accuracy, weekday vs weekend, 149 cities' },
       { value: '96', unit: '%', label: 'the exact weekday, across 33 cities' },
       { value: '83', unit: '%', label: 'on cities the model never saw' }] },
-  { slug: 'ghost-fleet', name: 'Ghost Fleet', year: 2026, context: 'NOVA Hackathon 2026 · national Grand Finale',
+  { slug: 'ghost-fleet', name: 'Ghost Fleet', year: 2026, context: 'Nova 2026 · reached the national Grand Finale',
     pitch: 'Finds ships in satellite radar and screens the sanctioned shadow-fleet tankers among them.',
     stack: ['Python', 'Machine learning', 'Maps', 'Data visualisation'],
     metrics: [

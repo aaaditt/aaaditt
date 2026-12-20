@@ -22,8 +22,7 @@
       },
       {
         "name": "AI Fluency for Students",
-        "issuer": "Anthropic",
-        "year": 2026
+        "issuer": "Anthropic"
       },
       {
         "name": "Introduction to Networking",
@@ -101,7 +100,7 @@
   "arcade": {
     "intro": "The valley on my portfolio is finished. This one isn't. Every block on this island was placed by someone visiting this page.",
     "rules": [
-      "Pick a block below. Clicking it opens a pre-filled issue: just submit it.",
+      "Pick a block above. Clicking it opens a pre-filled issue: just submit it.",
       "A GitHub Action places your block within a few minutes and signs it with your username.",
       "One block per visit, please. The lake is load-bearing.",
       "Rate limit: one block per person every ten minutes. Only the issue title is read, and only if it matches exactly."

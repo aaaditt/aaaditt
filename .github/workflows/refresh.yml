@@ -75,5 +75,15 @@ jobs:
           git add assets README.md data
           git diff --quiet --staged && exit 0
           git commit -m "chore: refresh profile"
-          git pull --rebase --autostash
-          git push
+          # The arcade may have landed a block while we were building. Only generated
+          # files can conflict, so keep ours, then redraw the plot and README from the
+          # merged data/plot.json so no visitor's block is ever lost.
+          for attempt in 1 2 3; do
+            git pull --rebase -X theirs --quiet origin main
+            node scripts/build-plot.mjs && node scripts/build-readme.mjs
+            git add assets README.md
+            git diff --quiet --staged || git commit --quiet --amend --no-edit
+            git push --quiet origin HEAD:main && exit 0
+            sleep $((attempt * 5))
+          done
+          exit 1

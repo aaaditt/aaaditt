@@ -10,6 +10,7 @@ export const SIGNS = [
   { id: 'studio', n: '02', label: 'DESIGN STUDIO' },
   { id: 'arcade', n: '03', label: 'ARCADE' },
   { id: 'workshop', n: '04', label: 'WORKSHOP' },
+  { id: 'tent', n: '05', label: 'TROPHY TENT' },
   { id: 'machine', n: '06', label: 'MACHINE' },
 ];
 
