@@ -218,17 +218,30 @@
    "type": "grass",
    "by": "aaaditt",
    "at": "2026-12-20T16:10:25.786Z"
+  },
+  {
+   "x": 13,
+   "z": 11,
+   "y": 1,
+   "type": "lantern",
+   "by": "aaaditt",
+   "at": "2026-12-20T16:23:24.967Z"
   }
  ],
  "builders": {
-  "aaaditt": 1
+  "aaaditt": 2
  },
  "recent": [
+  {
+   "login": "aaaditt",
+   "type": "lantern",
+   "at": "2026-12-20T16:23:24.967Z"
+  },
   {
    "login": "aaaditt",
    "type": "grass",
    "at": "2026-12-20T16:10:25.786Z"
   }
  ],
- "total": 1
+ "total": 2
 }
