@@ -1,7 +1,9 @@
 {
-  "_comment": "Edit this file and the profile updates itself on the next refresh. It is the one hand-written signal on the page.",
-  "building": "a cinematic portfolio",
-  "learning": "UX certification — module 4 of 7",
-  "open_to": "internships · freelance ui work",
+  "_comment": "Edit this file and the profile updates itself on the next refresh. It is the one hand-written signal on the page. Sources: Atlas goal/build-atlas.md, role/csp-it-project-support.md, role/technical-executive-acm.md, education/btech-cs-bits.md.",
+  "building": "Atlas: my own knowledge graph, with a read-only MCP server",
+  "learning": "B.Tech CS at BITS Pilani Dubai, class of 2028",
+  "working": "freelance data scientist · CSP Solutions",
+  "leading": "technical executive · ACM BPDC",
+  "open_to": "interesting problems · design × engineering work",
   "status": "ON AIR"
 }

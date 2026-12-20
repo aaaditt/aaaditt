@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="44" viewBox="0 0 120 44" role="img" aria-label="ORCID"><title>ORCID</title><style>.glint{animation:glint 7s 1.8s infinite}
+      @keyframes glint{0%,80%{transform:translateX(0);opacity:0}84%{opacity:.35}96%{transform:translateX(156px);opacity:0}100%{opacity:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}</style>
+  <g class="chip">
+    <rect x="4" y="4" width="116" height="40" rx="5" fill="rgba(0,0,0,.55)"/>
+    <rect x="1" y="1" width="114" height="38" rx="5" fill="#0d1322" stroke="rgba(244,241,232,.55)" stroke-width="2"/>
+    <path d="M22 11h6v2h-6zM18 13h4v2h-4zM28 13h4v2h-4zM16 15h2v2h-2zM22 15h2v2h-2zM32 15h2v2h-2zM16 17h2v2h-2zM28 17h2v2h-2zM32 17h2v2h-2zM16 19h2v2h-2zM22 19h2v2h-2zM26 19h2v2h-2zM32 19h2v2h-2zM16 21h2v2h-2zM22 21h2v2h-2zM28 21h2v2h-2zM32 21h2v2h-2zM16 23h2v2h-2zM22 23h2v2h-2zM32 23h2v2h-2zM18 25h4v2h-4zM28 25h4v2h-4zM22 27h6v2h-6z" fill="#c8553d"/>
+    <path d="M46 13h6v2h-6zM44 15h2v2h-2zM52 15h2v2h-2zM44 17h2v2h-2zM52 17h2v2h-2zM44 19h2v2h-2zM52 19h2v2h-2zM44 21h2v2h-2zM52 21h2v2h-2zM44 23h2v2h-2zM52 23h2v2h-2zM46 25h6v2h-6zM56 13h8v2h-8zM56 15h2v2h-2zM64 15h2v2h-2zM56 17h2v2h-2zM64 17h2v2h-2zM56 19h8v2h-8zM56 21h2v2h-2zM60 21h2v2h-2zM56 23h2v2h-2zM62 23h2v2h-2zM56 25h2v2h-2zM64 25h2v2h-2zM70 13h6v2h-6zM68 15h2v2h-2zM76 15h2v2h-2zM68 17h2v2h-2zM68 19h2v2h-2zM68 21h2v2h-2zM68 23h2v2h-2zM76 23h2v2h-2zM70 25h6v2h-6zM80 13h6v2h-6zM82 15h2v2h-2zM82 17h2v2h-2zM82 19h2v2h-2zM82 21h2v2h-2zM82 23h2v2h-2zM80 25h6v2h-6zM88 13h8v2h-8zM88 15h2v2h-2zM96 15h2v2h-2zM88 17h2v2h-2zM96 17h2v2h-2zM88 19h2v2h-2zM96 19h2v2h-2zM88 21h2v2h-2zM96 21h2v2h-2zM88 23h2v2h-2zM96 23h2v2h-2zM88 25h8v2h-8z" fill="#f4f1e8"/>
+    <clipPath id="cl"><rect x="2" y="2" width="112" height="36" rx="4"/></clipPath>
+    <g clip-path="url(#cl)"><rect class="glint" x="-30" y="2" width="14" height="36" fill="#ffc56b" opacity="0"/></g>
+  </g></svg>

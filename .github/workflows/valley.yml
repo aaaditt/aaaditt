@@ -1,0 +1,103 @@
+name: grow the valley
+
+# A visitor opens an issue titled `valley|place|<type>` (the block buttons on the profile
+# pre-fill it). This places their block on data/plot.json, redraws assets/plot-*.svg,
+# replies on the issue and closes it.
+#
+# Security notes:
+# - Untrusted text (the issue title, the author's login) reaches the scripts ONLY through
+#   `env:`. No `${{ github.event.* }}` expression appears inside any `run:` script, so a
+#   crafted title can't inject shell. valley-move.mjs validates the title against an exact
+#   regex and the login against GitHub's login rules before using either.
+# - The token can write repo contents and issues, nothing else.
+# - The job never checks out or runs code from the issue; it runs this repo's own scripts.
+
+on:
+  issues:
+    types: [opened]
+
+permissions: {}
+
+# No concurrency group on purpose: GitHub keeps only ONE pending run per group and
+# cancels the others, which would silently drop moves in a burst. Instead the push
+# retry loop below re-plays the move on a fresh checkout whenever the branch moved.
+
+jobs:
+  move:
+    if: startsWith(github.event.issue.title, 'valley|')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      issues: write
+    env:
+      VALLEY_TITLE: ${{ github.event.issue.title }}
+      VALLEY_LOGIN: ${{ github.event.issue.user.login }}
+      ISSUE_NUMBER: ${{ github.event.issue.number }}
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      # same inputs refresh.yml gives build-readme.mjs, so a move never drops a section
+      GH_LOGIN: ${{ github.repository_owner }}
+      LIVE_URL: ${{ vars.LIVE_URL }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Place the block, redraw, commit
+        id: move
+        run: |
+          set -euo pipefail
+          git config user.name "valley-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          branch="$(git rev-parse --abbrev-ref HEAD)"
+          export VALLEY_COMMENT_FILE="$RUNNER_TEMP/comment.md"
+          for attempt in 1 2 3 4 5; do
+            git fetch --quiet origin "$branch"
+            git reset --quiet --hard "origin/$branch"
+            node scripts/valley-move.mjs > "$RUNNER_TEMP/result.json"
+            cat "$RUNNER_TEMP/result.json"
+            ok="$(jq -r '.ok' "$RUNNER_TEMP/result.json")"
+            code="$(jq -r '.code' "$RUNNER_TEMP/result.json")"
+            echo "ok=$ok" >> "$GITHUB_OUTPUT"
+            echo "code=$code" >> "$GITHUB_OUTPUT"
+            if [ "$ok" != "true" ]; then exit 0; fi
+            type="$(jq -r '.type' "$RUNNER_TEMP/result.json")"
+            node scripts/build-plot.mjs
+            if [ -f scripts/build-readme.mjs ]; then
+              node scripts/build-readme.mjs || echo "readme rebuild skipped"
+            fi
+            git add data/plot.json assets/plot-day.svg assets/plot-night.svg
+            if [ -f README.md ]; then git add README.md; fi
+            git commit --quiet -m "valley: @${VALLEY_LOGIN} placed ${type}"
+            if git push --quiet origin "HEAD:$branch"; then exit 0; fi
+            echo "push raced another commit; replaying the move on a fresh checkout ($attempt/5)"
+            sleep $((attempt * 3))
+          done
+          echo "could not push after 5 attempts" >&2
+          exit 1
+
+      - name: Reply and close (placed)
+        if: steps.move.outputs.ok == 'true'
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body-file "$RUNNER_TEMP/comment.md"
+          gh issue close "$ISSUE_NUMBER" --reason completed
+
+      - name: Reply and close (not placed)
+        if: steps.move.outputs.ok == 'false'
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body-file "$RUNNER_TEMP/comment.md"
+          gh issue close "$ISSUE_NUMBER" --reason "not planned"
+
+      - name: Reply on failure
+        if: failure()
+        run: |
+          {
+            echo "Something went wrong while placing your block, so nothing changed. Sorry!"
+            echo "Please try again in a few minutes: https://github.com/aaaditt"
+          } > "$RUNNER_TEMP/oops.md"
+          gh issue comment "$ISSUE_NUMBER" --body-file "$RUNNER_TEMP/oops.md"

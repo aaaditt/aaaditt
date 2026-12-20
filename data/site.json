@@ -1,13 +1,54 @@
 {
+  "_version": 2,
   "name": "AADIT",
   "kicker": "DESIGN × ENGINEERING",
-  "footer": "build things that feel as good as they work",
+  "footer": "built in a pixel valley · every number on this page is real",
   "location": "dubai",
+  "bubbles": [
+    "Hi, I'm Aadit!",
+    "Pick a build!",
+    "Read the sign!",
+    "Mind the lake.",
+    "It's all real data.",
+    "Ask the ground!",
+    "Hunt's in an hour!",
+    "Place a block!",
+    "Night shift's on.",
+    "Shipped it. Again.",
+    "Leave me a note!",
+    "Come inside!"
+  ],
   "taglines": [
-    "full-stack dev · ui/ux · design-obsessed",
-    "i make things that feel as good as they work",
-    "if it doesn't exist yet, that's just a to-do",
+    "i design it, build it, then measure it",
+    "seismic noise, radar blips, 193 hiders",
     "the last ten percent is the whole product",
-    "currently building a cinematic portfolio"
-  ]
+    "if it doesn't exist yet, that's a to-do",
+    "every number here has a receipt"
+  ],
+  "sections": {
+    "code": {
+      "title": "CODE LAB",
+      "sub": "six builds, each with the number it earned and the part that broke"
+    },
+    "studio": {
+      "title": "DESIGN STUDIO",
+      "sub": "posters, tools and side quests that got out of hand"
+    },
+    "arcade": {
+      "title": "THE ARCADE",
+      "sub": "this valley is unfinished on purpose. place a block."
+    },
+    "workshop": {
+      "title": "THE WORKSHOP",
+      "sub": "my commits, rebuilt as a town that grows every time I ship"
+    },
+    "tent": {
+      "title": "TROPHY TENT",
+      "sub": "certificates on the wall, medals on the pole, the trail outside"
+    },
+    "machine": {
+      "title": "THE MACHINE",
+      "sub": "how this page rebuilds itself while I'm asleep"
+    }
+  }
 }

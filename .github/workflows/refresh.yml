@@ -10,11 +10,14 @@ on:
     paths:
       - "scripts/**"
       - "data/**"
-      - "assets/demos/**"
       - ".github/workflows/refresh.yml"
 
 permissions:
   contents: write
+
+concurrency:
+  group: profile-write
+  cancel-in-progress: false
 
 jobs:
   refresh:
@@ -25,46 +28,52 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
       GH_LOGIN: ${{ github.repository_owner }}
       TZ_OFFSET: "4"
-      TZ_LABEL: "gulf standard time"
+      LIVE_URL: ${{ vars.LIVE_URL }}
     steps:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
 
-      # Re-samples the avatar so a new profile picture reaches the hero on its
-      # own. Never fatal: if it can't run, the committed grid is still good.
-      - name: Portrait from the live avatar
-        continue-on-error: true
-        run: npm i --no-save --no-audit --no-fund sharp && node scripts/build-portrait.mjs
+      # The static world: only changes when its scripts or data change, cheap to rebuild.
+      - name: The valley (hero, signposts, 3D island)
+        run: |
+          node scripts/build-valley.mjs
+          node scripts/build-signposts.mjs
+          node scripts/build-stl.mjs
 
-      - name: Hero and divider
-        run: node scripts/build-chrome.mjs
+      - name: Case files, studio, trophy tent
+        run: |
+          node scripts/build-casefiles.mjs
+          node scripts/build-studio.mjs
+          node scripts/build-tent.mjs
+          node scripts/build-chips.mjs
 
-      - name: Tech stack
-        run: node scripts/build-stack.mjs
+      # The live data: contributions, languages, rhythm.
+      - name: The workshop (city, stats, pulse, seasons)
+        run: |
+          node scripts/build-city.mjs
+          node scripts/build-stats.mjs
+          node scripts/build-pulse.mjs
+          node scripts/build-seasons.mjs
 
-      - name: Project cards and contact chips
-        run: node scripts/build-cards.mjs
+      - name: The arcade plot
+        run: node scripts/build-plot.mjs
 
-      - name: Commit rhythm and activity
-        run: node scripts/build-pulse.mjs --out=assets/pulse.svg
+      - name: Asset budget and SVG sanity
+        run: node scripts/check-assets.mjs
 
-      - name: Stats card
-        run: node scripts/build-stats.mjs --out=assets/stats.svg
-
-      - name: The reel — a year of commits as film
-        run: node scripts/build-reel.mjs --out=assets/reel.svg
-
-      - name: Sync the README to what's on disk
+      - name: Write the README
         run: node scripts/build-readme.mjs
 
+      # Only commit when every step above passed, so a half-built page never ships.
       - name: Commit whatever changed
-        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets README.md data/portrait.json
-          git diff --quiet --staged || git commit -m "chore: refresh profile"
+          git add assets README.md data
+          git diff --quiet --staged && exit 0
+          git commit -m "chore: refresh profile"
+          git pull --rebase --autostash
           git push

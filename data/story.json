@@ -1,0 +1,113 @@
+{
+  "_version": 1,
+  "_sources": "about: portfolio src/content/about.ts (STORY, ABOUT) + Atlas profile card. tent.credentials: Atlas vault/credential/*.md + portfolio about.ts CREDENTIALS (links). tent.trail: Atlas vault/role/*.md + portfolio projects.ts (events section).",
+  "about": [
+    "I'm Aadit, a Computer Science student at BITS Pilani Dubai. I design and build software end to end: AI systems, data tools and real-time apps that real people use, plus the posters that tell people about them.",
+    "The through-line is that the design and the engineering are one job, and it isn't done until there's a number. A seismic model is worth its 94.9%. A campus game is worth the 193 students who hid in it. If something failed its pass mark, the README says so.",
+    "Right now I'm a freelance data scientist at CSP Solutions, where I first interned building AI agents; Technical Executive at ACM BPDC, building the tech behind campus events; and building Atlas, a knowledge graph of my own work that Claude can read. I'm based in Dubai."
+  ],
+  "tent": {
+    "credentials": [
+      {
+        "name": "Google AI Professional Certificate (7 courses)",
+        "issuer": "Google, on Coursera",
+        "year": 2026,
+        "url": "https://www.credly.com/go/b9epHuVW"
+      },
+      {
+        "name": "Foundations of User Experience (UX) Design",
+        "issuer": "Google, on Coursera",
+        "year": 2026,
+        "url": "https://coursera.org/verify/XME62UUMPKTV"
+      },
+      {
+        "name": "AI Fluency for Students",
+        "issuer": "Anthropic",
+        "year": 2026
+      },
+      {
+        "name": "Introduction to Networking",
+        "issuer": "NVIDIA, on Coursera",
+        "year": 2026,
+        "url": "https://coursera.org/verify/DV1ARCVI8X8J"
+      },
+      {
+        "name": "Prompt Engineering for ChatGPT",
+        "issuer": "Vanderbilt University, on Coursera",
+        "year": 2025,
+        "url": "https://coursera.org/verify/0SJDMM93NJJ7"
+      },
+      {
+        "name": "Introduction to Front-End Development",
+        "issuer": "Meta, on Coursera",
+        "year": 2025,
+        "url": "https://coursera.org/verify/G77WQT7QHFXW"
+      },
+      {
+        "name": "Design, Build & Publish your Portfolio with Figma & Framer",
+        "issuer": "Skillshare, on Coursera",
+        "year": 2026,
+        "url": "https://coursera.org/verify/DQ6QG146J3JR"
+      },
+      {
+        "name": "State-Level Badminton Player, Maharashtra",
+        "issuer": "Maharashtra",
+        "year": 2019
+      }
+    ],
+    "trail": [
+      {
+        "when": "2021–2023",
+        "what": "House Captain, elected twice: a 200+ student house",
+        "where": "Podar International School"
+      },
+      {
+        "when": "2023–now",
+        "what": "Freelance graphic designer: 10+ client briefs, 100% on time",
+        "where": "Self-employed"
+      },
+      {
+        "when": "2024–now",
+        "what": "Creative Executive: posters and campaigns for 10+ events; badminton for 50+ athletes",
+        "where": "IEEE BPDC · BITS Sports Festival"
+      },
+      {
+        "when": "2025",
+        "what": "Led a team of eight; first author of the ship-chartering AI paper",
+        "where": "BITS Pilani Dubai, CS dept."
+      },
+      {
+        "when": "2025–2026",
+        "what": "Professional Assistant, Engineering Graphics lab: 30+ students weekly",
+        "where": "BITS Pilani Dubai"
+      },
+      {
+        "when": "Jun–Jul 2026",
+        "what": "AI agents intern: 2 internal agents, a 50-LLM benchmark",
+        "where": "CSP Solutions (Practice School-I)"
+      },
+      {
+        "when": "Sep 2026–now",
+        "what": "Technical Executive: Meccha Campus, ACM Teach, a Cloud & DevOps workshop",
+        "where": "ACM BPDC"
+      },
+      {
+        "when": "Nov 2026–now",
+        "what": "Rehired as a freelance data scientist",
+        "where": "CSP Solutions"
+      }
+    ]
+  },
+  "arcade": {
+    "intro": "The valley on my portfolio is finished. This one isn't. Every block on this island was placed by someone visiting this page.",
+    "rules": [
+      "Pick a block below. Clicking it opens a pre-filled issue: just submit it.",
+      "A GitHub Action places your block within a few minutes and signs it with your username.",
+      "One block per visit, please. The lake is load-bearing.",
+      "Rate limit: one block per person every ten minutes. Only the issue title is read, and only if it matches exactly."
+    ]
+  },
+  "machine": {
+    "intro": "Nobody updates this page by hand. A few JSON files hold the facts, Node scripts with no dependencies draw every picture twice (day and night), and GitHub Actions redraw the live parts on a schedule. This is the wiring."
+  }
+}

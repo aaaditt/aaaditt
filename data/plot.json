@@ -1,0 +1,218 @@
+{
+ "_comment": "GROW THE VALLEY: the community-built island. Written only by scripts/valley-move.mjs (via .github/workflows/valley.yml). x,z in 0..23 on the plot, y = height. Seed blocks (by the owner) are not counted in total/builders.",
+ "size": 24,
+ "seededAt": "2026-12-20T00:00:00.000Z",
+ "blocks": [
+  {
+   "x": 9,
+   "z": 11,
+   "y": 0,
+   "type": "sand",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 9,
+   "z": 12,
+   "y": 0,
+   "type": "sand",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 10,
+   "z": 10,
+   "y": 0,
+   "type": "sand",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 10,
+   "z": 11,
+   "y": 0,
+   "type": "grass",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 10,
+   "z": 12,
+   "y": 0,
+   "type": "grass",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 10,
+   "z": 13,
+   "y": 0,
+   "type": "sand",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 11,
+   "z": 9,
+   "y": 0,
+   "type": "sand",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 11,
+   "z": 10,
+   "y": 0,
+   "type": "grass",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 11,
+   "z": 11,
+   "y": 0,
+   "type": "grass",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 11,
+   "z": 12,
+   "y": 0,
+   "type": "grass",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 11,
+   "z": 13,
+   "y": 0,
+   "type": "grass",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 11,
+   "z": 14,
+   "y": 0,
+   "type": "sand",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 12,
+   "z": 9,
+   "y": 0,
+   "type": "sand",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 12,
+   "z": 10,
+   "y": 0,
+   "type": "grass",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 12,
+   "z": 11,
+   "y": 0,
+   "type": "grass",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 12,
+   "z": 12,
+   "y": 0,
+   "type": "grass",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 12,
+   "z": 13,
+   "y": 0,
+   "type": "grass",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 12,
+   "z": 14,
+   "y": 0,
+   "type": "sand",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 13,
+   "z": 10,
+   "y": 0,
+   "type": "sand",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 13,
+   "z": 11,
+   "y": 0,
+   "type": "grass",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 13,
+   "z": 12,
+   "y": 0,
+   "type": "grass",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 13,
+   "z": 13,
+   "y": 0,
+   "type": "sand",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 14,
+   "z": 11,
+   "y": 0,
+   "type": "sand",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 14,
+   "z": 12,
+   "y": 0,
+   "type": "sand",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 11,
+   "z": 11,
+   "y": 1,
+   "type": "tree",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "x": 12,
+   "z": 13,
+   "y": 1,
+   "type": "sign",
+   "by": "aaaditt",
+   "at": "2026-12-20T00:00:00.000Z"
+  }
+ ],
+ "builders": {},
+ "recent": [],
+ "total": 0
+}

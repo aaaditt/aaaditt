@@ -1,0 +1,12 @@
+{
+  "name": "valley-live",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Live sky strip for the aaaditt profile README: the valley under the real sky over Dubai.",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "dev": "node dev.mjs",
+    "snap": "node dev.mjs --snap"
+  }
+}

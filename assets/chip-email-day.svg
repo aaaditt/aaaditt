@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="44" viewBox="0 0 120 44" role="img" aria-label="EMAIL"><title>EMAIL</title><style>.glint{animation:glint 7s 1.2s infinite}
+      @keyframes glint{0%,80%{transform:translateX(0);opacity:0}84%{opacity:.35}96%{transform:translateX(156px);opacity:0}100%{opacity:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}</style>
+  <g class="chip">
+    <rect x="4" y="4" width="116" height="40" rx="5" fill="rgba(23,32,43,.35)"/>
+    <rect x="1" y="1" width="114" height="38" rx="5" fill="#fffcf4" stroke="#27374d" stroke-width="2"/>
+    <path d="M16 13h18v2h-18zM16 15h4v2h-4zM30 15h4v2h-4zM16 17h2v2h-2zM20 17h2v2h-2zM28 17h2v2h-2zM32 17h2v2h-2zM16 19h2v2h-2zM22 19h2v2h-2zM26 19h2v2h-2zM32 19h2v2h-2zM16 21h2v2h-2zM24 21h2v2h-2zM32 21h2v2h-2zM16 23h2v2h-2zM32 23h2v2h-2zM16 25h18v2h-18z" fill="#c8553d"/>
+    <path d="M44 13h10v2h-10zM44 15h2v2h-2zM44 17h2v2h-2zM44 19h8v2h-8zM44 21h2v2h-2zM44 23h2v2h-2zM44 25h10v2h-10zM56 13h2v2h-2zM64 13h2v2h-2zM56 15h4v2h-4zM62 15h4v2h-4zM56 17h2v2h-2zM60 17h2v2h-2zM64 17h2v2h-2zM56 19h2v2h-2zM60 19h2v2h-2zM64 19h2v2h-2zM56 21h2v2h-2zM64 21h2v2h-2zM56 23h2v2h-2zM64 23h2v2h-2zM56 25h2v2h-2zM64 25h2v2h-2zM70 13h6v2h-6zM68 15h2v2h-2zM76 15h2v2h-2zM68 17h2v2h-2zM76 17h2v2h-2zM68 19h10v2h-10zM68 21h2v2h-2zM76 21h2v2h-2zM68 23h2v2h-2zM76 23h2v2h-2zM68 25h2v2h-2zM76 25h2v2h-2zM80 13h6v2h-6zM82 15h2v2h-2zM82 17h2v2h-2zM82 19h2v2h-2zM82 21h2v2h-2zM82 23h2v2h-2zM80 25h6v2h-6zM88 13h2v2h-2zM88 15h2v2h-2zM88 17h2v2h-2zM88 19h2v2h-2zM88 21h2v2h-2zM88 23h2v2h-2zM88 25h10v2h-10z" fill="#17202b"/>
+    <clipPath id="cl"><rect x="2" y="2" width="112" height="36" rx="4"/></clipPath>
+    <g clip-path="url(#cl)"><rect class="glint" x="-30" y="2" width="14" height="36" fill="#ffffff" opacity="0"/></g>
+  </g></svg>
